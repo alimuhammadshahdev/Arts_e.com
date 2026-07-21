@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact Arts Pakistan." />
+  <meta name="geo.region" content="PK" />
+  <meta name="theme-color" content="#df6f78" />
+  <title>Contact | Arts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-shell"></div>
+
+  <main id="main">
+    <section class="page-hero page-hero-contact"><div class="container"><p class="eyebrow">We would love to hear from you</p><h1>Let's make something lovely.</h1><p>Questions, product thoughts or a kind hello - our small team is here.</p></div></section>
+    <section class="contact-section section-pad">
+      <div class="container contact-grid">
+        <aside class="contact-intro">
+          <p class="eyebrow">Send a note</p>
+          <h2>We're all ears.</h2>
+          <p>Our inbox is looked after by real people who love a good notebook, a thoughtful card and a joyful gift as much as you do.</p>
+          <div class="contact-method"><span>EMAIL</span><a href="mailto:hello@arts.pk">hello@arts.pk</a></div>
+          <div class="contact-method"><span>HOURS</span><p>Monday to Friday, 9am - 5pm PKT</p></div>
+          <div class="contact-panel"><strong>Looking for an order?</strong><p>Include your order number and we will get it sorted.</p></div>
+        </aside>
+        <form class="contact-form" data-contact-form>
+          <div class="form-row"><label>First name<input name="firstName" autocomplete="given-name" required /></label><label>Last name<input name="lastName" autocomplete="family-name" required /></label></div>
+          <label>Email address<input name="email" type="email" autocomplete="email" required /></label>
+          <label>What can we help with?<select name="topic"><option>Order question</option><option>Product question</option><option>Wholesale or partnership</option><option>Something else</option></select></label>
+          <label>Your message<textarea name="message" rows="6" placeholder="Tell us a little more..." required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section class="faq-section section-pad"><div class="container"><div class="section-heading section-heading-center"><p class="eyebrow">Helpful details</p><h2>Quick answers</h2></div><div class="faq-grid"><article><h3>When will my order arrive?</h3><p>Most orders are dispatched within two business days and delivered across Pakistan in 2-5 working days. You will receive a tracking note as soon as it is on its way.</p></article><article><h3>Can I return something?</h3><p>Unused items can be returned or replaced within 7 days of delivery. Get in touch and we will help.</p></article><article><h3>Do you offer gift notes?</h3><p>Yes. Add a little note at checkout and we will tuck it into the parcel with care.</p></article></div></div></section>
+  </main>
+
+  <div id="footer-shell"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

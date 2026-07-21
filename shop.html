@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Shop gifts, stationery and boutique finds at Arts Pakistan." />
+  <meta name="geo.region" content="PK" />
+  <meta name="theme-color" content="#df6f78" />
+  <title>Shop | Arts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-shell"></div>
+
+  <main id="main">
+    <section class="page-hero page-hero-shop">
+      <div class="container">
+        <p class="eyebrow">Shop the collection</p>
+        <h1>Everyday finds, artfully chosen.</h1>
+        <p>Explore thoughtful gifts, inspiring stationery and boutique favourites.</p>
+      </div>
+    </section>
+
+    <section class="shop-section section-pad">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div>
+            <p class="eyebrow">Curated for you</p>
+            <h2 id="shop-title">All products</h2>
+          </div>
+          <label class="shop-search"><span class="sr-only">Filter products</span><input id="shop-search" type="search" placeholder="Filter this collection" /></label>
+          <label class="sort-control">Sort by
+            <select id="shop-sort">
+              <option value="featured">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+              <option value="name">Name: A-Z</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="shop-layout">
+          <aside class="filters" aria-label="Product filters">
+            <div class="filter-head"><h3>Refine</h3><button data-clear-filters type="button">Clear all</button></div>
+            <fieldset class="filter-group"><legend>Category</legend><div data-category-filters></div></fieldset>
+            <fieldset class="filter-group"><legend>Price</legend>
+              <label><input type="radio" name="price" value="all" checked /> Any price</label>
+              <label><input type="radio" name="price" value="under-1500" /> Under Rs. 1,500</label>
+              <label><input type="radio" name="price" value="1500-3000" /> Rs. 1,500 to Rs. 3,000</label>
+              <label><input type="radio" name="price" value="over-3000" /> Rs. 3,000 and over</label>
+            </fieldset>
+            <fieldset class="filter-group"><legend>Availability</legend>
+              <label><input id="in-stock-filter" type="checkbox" /> In stock</label>
+            </fieldset>
+          </aside>
+          <div>
+            <div class="results-bar"><span id="result-count" aria-live="polite"></span><button class="mobile-filter-toggle" type="button" data-toggle-filters>Filters</button></div>
+            <div class="product-grid shop-products" data-shop-products></div>
+            <div class="empty-state" data-no-results hidden><h3>No close matches yet.</h3><p>Try another keyword or clear a filter to see the full collection.</p><button class="btn btn-secondary" data-clear-filters type="button">Show all products</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-shell"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

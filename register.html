@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Create an Arts Pakistan account." />
+  <meta name="geo.region" content="PK" />
+  <meta name="theme-color" content="#df6f78" />
+  <title>Create account | Arts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="auth">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-shell"></div>
+
+  <main id="main" class="auth-page">
+    <section class="auth-section">
+      <div class="auth-card">
+        <p class="eyebrow">A lovely beginning</p>
+        <h1>Create your account.</h1>
+        <p class="auth-intro">Save your session, then return straight to your order when you are ready.</p>
+        <form class="auth-form" data-register-form novalidate>
+          <label>Full name<input name="name" type="text" autocomplete="name" minlength="2" required /></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
+          <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" aria-describedby="password-help" required /></label>
+          <p class="field-help" id="password-help">Use 8 or more characters, including a letter and a number.</p>
+          <label>Confirm password<input name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required /></label>
+          <button class="btn btn-primary" type="submit">Create account</button>
+          <p class="auth-message" data-auth-message aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">Already have an account? <a data-auth-alternate="login" href="login.html">Log in</a></p>
+        <a class="auth-back" href="shop.html">Continue browsing</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-shell"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

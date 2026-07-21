@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Arts brings thoughtful gifts, stationery and boutique finds together in Pakistan." />
+  <meta name="geo.region" content="PK" />
+  <meta name="theme-color" content="#df6f78" />
+  <title>Arts | Gifts, Stationery &amp; Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-shell"></div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-home-eyebrow>Thoughtfully chosen</p>
+          <h1 data-home-title>Give more colour to everyday moments.</h1>
+          <p class="hero-lead" data-home-lead>Arts brings gifts, stationery and boutique finds together in one beautifully useful place.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="shop.html?category=Gift">Shop gifts <span aria-hidden="true">-&gt;</span></a>
+            <a class="btn btn-secondary" href="shop.html?category=Stationery">Explore stationery</a>
+          </div>
+          <div class="trust-row" aria-label="Store benefits">
+            <span>Nationwide delivery</span><span>Small-batch favorites</span><span>Easy returns</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-orbit hero-orbit-one"></div>
+          <div class="hero-orbit hero-orbit-two"></div>
+          <img data-home-image src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=1200&amp;q=85&amp;auto=format&amp;fit=crop" alt="Arts gift collection" />
+          <div class="hero-note"><span>New arrivals</span><strong>Made for every thoughtful moment</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section section-pad">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow">Browse your way</p>
+          <h2>Three ways to make a moment special.</h2>
+        </div>
+        <div class="category-grid" data-categories></div>
+      </div>
+    </section>
+
+    <section class="section-pad featured-section">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div><p class="eyebrow">Most loved</p><h2>Fresh favourites for you</h2></div>
+          <a class="text-link" href="shop.html">Shop all products <span aria-hidden="true">-&gt;</span></a>
+        </div>
+        <div class="product-grid" data-featured-products></div>
+      </div>
+    </section>
+
+    <section class="section-pad promo-section">
+      <div class="container promo-grid">
+        <article class="promo-card promo-paper">
+          <div>
+            <p class="eyebrow">Gift beautifully</p>
+            <h2 data-gift-title>A little joy, wrapped beautifully.</h2>
+            <p data-gift-copy>Cards, gifts and dolls for all the reasons you want to make someone smile.</p>
+            <a class="text-link" href="shop.html?category=Gift">Explore the gift edit <span aria-hidden="true">-&gt;</span></a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=900&amp;q=80&amp;auto=format&amp;fit=crop" alt="Wrapped gift" />
+        </article>
+        <article class="promo-card promo-beauty">
+          <div>
+            <p class="eyebrow">Boutique finds</p>
+            <h2>Small details, strong point of view.</h2>
+            <p>Accessories and colourful finds for carrying your personal style forward.</p>
+            <a class="text-link" href="shop.html?category=Boutique">Shop the boutique <span aria-hidden="true">-&gt;</span></a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1523779917675-b6ed3a42a561?w=900&amp;q=80&amp;auto=format&amp;fit=crop" alt="Boutique tote bag" />
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section section-pad">
+      <div class="container story-grid">
+        <div class="story-photo"><img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=1000&amp;q=80&amp;auto=format&amp;fit=crop" alt="A calm desk with notebooks and stationery" /></div>
+        <div class="story-copy">
+          <p class="eyebrow">The Arts way</p>
+          <h2>Useful can be a little bit wonderful.</h2>
+          <p>We gather creative, design-led finds that give everyday routines a brighter point of view. Pick a card that makes a feeling clear, a pen that makes you want to write, or a gift with a story.</p>
+          <a class="btn btn-secondary" href="contact.html">Meet the team</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-wrap">
+        <div><p class="eyebrow">A note from us</p><h2>Get 10% off your first Arts order.</h2><p>New drops, desk inspiration and gift ideas worth sharing across Pakistan.</p></div>
+        <form class="newsletter-form" data-newsletter>
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" placeholder="Your email address" required />
+          <button class="btn btn-primary" type="submit">Join the list</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-shell"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

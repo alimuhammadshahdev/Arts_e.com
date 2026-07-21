@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sign in to your Arts Pakistan account." />
+  <meta name="geo.region" content="PK" />
+  <meta name="theme-color" content="#df6f78" />
+  <title>Log in | Arts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="auth">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-shell"></div>
+
+  <main id="main" class="auth-page">
+    <section class="auth-section">
+      <div class="auth-card">
+        <p class="eyebrow">Welcome back</p>
+        <h1>Log in to your account.</h1>
+        <p class="auth-intro">Sign in to place your order and keep your Arts details close.</p>
+        <form class="auth-form" data-login-form novalidate>
+          <label>Email address<input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
+          <label>Password<input name="password" type="password" autocomplete="current-password" required /></label>
+          <button class="btn btn-primary" type="submit">Log in</button>
+          <p class="auth-message" data-auth-message aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">New here? <a data-auth-alternate="register" href="register.html">Create an account</a></p>
+        <a class="auth-back" href="admin-login.html">Administrator login</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-shell"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
